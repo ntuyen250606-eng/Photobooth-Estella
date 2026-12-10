@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9f3">
+  <meta name="description" content="Estella Photobooth. Thử chụp photobooth online, chọn khung yêu thích và lưu dải ảnh của bạn.">
+  <title>Estella Photobooth</title>
+  <link rel="icon" href="./estella-logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Đến nội dung</a>
+  <header class="site-header" id="trang-chu">
+    <div class="wrap header-inner">
+      <a class="brand" href="#trang-chu" aria-label="Estella Photobooth, trang chủ">
+        <img src="./estella-logo.png" alt="Estella Photobooth" width="1774" height="887">
+      </a>
+      <nav aria-label="Điều hướng chính">
+        <a class="home-link" href="#trang-chu">Trang chủ</a>
+        <a href="#khung-anh">Khung ảnh</a>
+        <a href="#lien-he">Liên hệ</a>
+      </nav>
+      <button class="button header-button" type="button" data-open-booth>Chụp thử <span aria-hidden="true">✦</span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> ESTELLA PHOTOBOOTH</p>
+        <h1 id="hero-title">Bắt lấy<br><em>khoảnh khắc</em><br>của bạn.</h1>
+        <p class="hero-description">Một chút ngẫu hứng, vài kiểu tạo dáng và một dải ảnh để giữ lại những phút giây đáng nhớ.</p>
+        <div class="hero-actions">
+          <button class="button primary" type="button" data-open-booth>Chụp ảnh ngay <span aria-hidden="true">✦</span></button>
+          <a class="text-link" href="#khung-anh">Xem khung ảnh</a>
+        </div>
+        <noscript><p>Bật JavaScript để chụp ảnh online.</p></noscript>
+      </div>
+      <figure class="hero-figure">
+        <img src="./photostrips.webp" alt="Hai dải ảnh photobooth trên nền hồng, ghi lại những kiểu tạo dáng vui nhộn của hai người bạn" width="1536" height="1024" fetchpriority="high">
+        <figcaption>Ảnh minh họa <span aria-hidden="true">✦</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="frames" id="khung-anh" aria-labelledby="frames-title">
+      <div class="wrap frames-inner">
+        <div class="section-heading">
+          <span class="section-spark" aria-hidden="true">✦</span>
+          <h2 id="frames-title">Thử một <em>khung ảnh</em></h2>
+          <p>Chọn khung bạn thích để bắt đầu chụp.</p>
+        </div>
+        <div class="frame-grid">
+          <article class="frame-card rose">
+            <div class="frame-display" aria-hidden="true">
+              <span class="frame-spark first">✧</span><span class="frame-spark second">✦</span>
+              <div class="sample-strip">
+                <img src="./sample-1.webp" alt="" width="480" height="240" loading="lazy">
+                <img src="./sample-2.webp" alt="" width="480" height="240" loading="lazy">
+                <img src="./sample-3.webp" alt="" width="480" height="240" loading="lazy">
+                <span>✦ Estella ✦</span>
+              </div>
+            </div>
+            <div class="frame-info"><div><h3>Hồng kẹo</h3><p>Ảnh màu</p></div><button class="button frame-button" type="button" data-open-booth="rose" aria-label="Chọn khung Hồng kẹo">Chọn khung</button></div>
+          </article>
+          <article class="frame-card classic">
+            <div class="frame-display" aria-hidden="true">
+              <span class="frame-spark first">✧</span><span class="frame-spark second">✦</span>
+              <div class="sample-strip">
+                <img src="./sample-1.webp" alt="" width="480" height="240" loading="lazy">
+                <img src="./sample-2.webp" alt="" width="480" height="240" loading="lazy">
+                <img src="./sample-3.webp" alt="" width="480" height="240" loading="lazy">
+                <span>✦ Estella ✦</span>
+              </div>
+            </div>
+            <div class="frame-info"><div><h3>Kem cổ điển</h3><p>Ảnh màu</p></div><button class="button frame-button" type="button" data-open-booth="classic" aria-label="Chọn khung Kem cổ điển">Chọn khung</button></div>
+          </article>
+          <article class="frame-card cherry">
+            <div class="frame-display" aria-hidden="true">
+              <span class="frame-spark first">✧</span><span class="frame-spark second">✦</span>
+              <div class="sample-strip">
+                <img src="./sample-1.webp" alt="" width="480" height="240" loading="lazy">
+                <img src="./sample-2.webp" alt="" width="480" height="240" loading="lazy">
+                <img src="./sample-3.webp" alt="" width="480" height="240" loading="lazy">
+                <span>✦ Estella ✦</span>
+              </div>
+            </div>
+            <div class="frame-info"><div><h3>Đỏ cherry</h3><p>Ảnh đen trắng</p></div><button class="button frame-button" type="button" data-open-booth="cherry" aria-label="Chọn khung Đỏ cherry">Chọn khung</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact wrap" id="lien-he" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <span class="section-spark" aria-hidden="true">✦</span>
+        <h2 id="contact-title">Hẹn gặp tại <em>Estella.</em></h2>
+        <p>Thông tin ghé tiệm và các kênh liên hệ sẽ được cập nhật tại đây.</p>
+      </div>
+      <dl class="contact-list">
+        <div><dt>Địa chỉ</dt><dd data-contact="address">Sẽ cập nhật</dd></div>
+        <div><dt>Facebook</dt><dd data-contact="facebook">Sẽ cập nhật</dd></div>
+        <div><dt>TikTok</dt><dd data-contact="tiktok">Sẽ cập nhật</dd></div>
+        <div><dt>Số điện thoại</dt><dd data-contact="phone">Sẽ cập nhật</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#trang-chu" aria-label="Estella Photobooth, về đầu trang"><img src="./estella-logo.png" alt="Estella Photobooth" width="1774" height="887" loading="lazy"></a>
+      <p>© Estella Photobooth</p>
+      <a class="text-link" href="#trang-chu">Về đầu trang</a>
+    </div>
+  </footer>
+
+  <dialog class="booth" id="booth" aria-labelledby="booth-title">
+    <div class="booth-heading">
+      <h2 id="booth-title">Chụp ảnh cùng <em>Estella</em></h2>
+      <form method="dialog"><button class="close-button" aria-label="Đóng photobooth" autofocus>×</button></form>
+    </div>
+    <div class="booth-layout">
+      <div class="camera" id="camera">
+        <video id="camera-video" autoplay muted playsinline hidden></video>
+        <div class="camera-empty" id="camera-empty"><span aria-hidden="true">✦</span><p>Máy ảnh đang tắt</p></div>
+        <span id="countdown" class="countdown" aria-hidden="true" hidden></span>
+      </div>
+      <div class="booth-controls">
+        <label for="frame-select">Khung ảnh</label>
+        <select id="frame-select">
+          <option value="rose">Hồng kẹo</option>
+          <option value="classic">Kem cổ điển</option>
+          <option value="cherry">Đỏ cherry</option>
+        </select>
+        <p id="booth-status" role="status">Cho phép truy cập máy ảnh để chụp 3 tấm. Ảnh chỉ được xử lý trên thiết bị của bạn.</p>
+        <button class="button primary" type="button" id="enable-camera">Bật máy ảnh</button>
+        <button class="button primary" type="button" id="take-photos" hidden>Chụp 3 tấm</button>
+        <button class="button primary" type="button" id="save-strip" hidden>Tải ảnh PNG</button>
+        <canvas id="photo-strip" class="photo-strip" role="img" aria-label="Dải ảnh Estella của bạn" hidden></canvas>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
