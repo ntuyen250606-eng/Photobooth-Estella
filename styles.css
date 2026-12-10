@@ -152,3 +152,10 @@ h2 { font-size: clamp(2.25rem, 4.5vw, 4.25rem); line-height: 1.1; }
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+@media (max-width: 360px) {
+  .header-inner { width: calc(100% - 1.25rem); gap: .25rem; }
+  .header-inner .brand { width: 76px; }
+  .header-inner nav { gap: .35rem; }
+  .header-button { padding-inline: .5rem; }
+}
