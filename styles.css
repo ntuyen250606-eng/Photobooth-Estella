@@ -88,6 +88,12 @@ h2 { font-size: clamp(2.25rem, 4.5vw, 4.25rem); line-height: 1.1; }
 .contact-list dt { font-weight: 700; }
 .contact-list dd { margin: 0; color: var(--muted); text-align: right; font-size: .875rem; overflow-wrap: anywhere; }
 .contact-list a { color: var(--accent); text-underline-offset: .2em; }
+
+.print-service { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .85rem 1.5rem; max-width: 1150px; margin-block-end: clamp(2rem, 4vw, 3.5rem); padding: clamp(1rem, 2vw, 1.5rem); border: 1px solid var(--line); border-radius: 15px; background: #fceef1; }
+.print-service h2 { font-size: 1.4rem; letter-spacing: -.025em; }
+.print-service p { margin: .35rem 0 0; color: var(--muted); }
+.print-service a { padding: .65rem 1rem; text-decoration: none; }
+
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner { min-height: 93px; }
 .footer-inner .brand { width: 135px; }
